@@ -1,0 +1,183 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI";
+  background: #f5f7fb;
+}
+
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: white;
+  padding: 20px;
+  height: 100vh;
+  border-right: 1px solid #eee;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar li {
+  list-style: none;
+  padding: 12px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar .active {
+  background: #e7f0ff;
+  color: #2563eb;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Layout */
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+/* Chatbox */
+.chatbox {
+  flex: 2;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-area {
+  height: 350px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+/* Messages */
+.chat {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 10px;
+  max-width: 70%;
+}
+
+.user {
+  align-self: flex-end;
+  background: #3b82f6;
+  color: white;
+}
+
+.bot {
+  align-self: flex-start;
+  background: #f1f5f9;
+}
+
+/* Input */
+.input-area {
+  display: flex;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px 0 0 8px;
+}
+
+.input-area button {
+  padding: 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Ticket Button */
+.ticket-btn {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Dashboard */
+.dashboard {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  flex: 1;
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card h4 {
+  margin: 0;
+  color: #6b7280;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Refresh */
+.refresh-btn {
+  margin: 10px 0;
+  padding: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* Ticket list */
+.ticket-list {
+  margin-top: 10px;
+}
+
+.ticket-item {
+  background: #f9fafb;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+.ticket-item span {
+  font-size: 12px;
+}
+
+.done {
+  color: green;
+}
+
+.pending {
+  color: orange;
+}
